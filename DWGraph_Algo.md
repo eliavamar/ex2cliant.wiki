@@ -1,8 +1,8 @@
-Implements the interface of dw_graph_algorithms.
-Represents the algorithems on a directed weighted graph.
-![image](https://user-images.githubusercontent.com/74323809/102720523-84f8f780-42fd-11eb-9127-d6db283b27c0.png)
-this method add a new node to the graph
-![image](https://user-images.githubusercontent.com/74323809/102720600-fcc72200-42fd-11eb-8e39-5df9af1e8b78.png)
+Implements the interface of dw_graph_algorithms.<br>
+Represents the algorithems on a directed weighted graph.<br>
+![image](https://user-images.githubusercontent.com/74323809/102720523-84f8f780-42fd-11eb-9127-d6db283b27c0.png)<br>
+this method add a new node to the graph<br>
+![image](https://user-images.githubusercontent.com/74323809/102720600-fcc72200-42fd-11eb-8e39-5df9af1e8b78.png)<br>
 his method connect between two given nodes with a given weight. If the nodes already connected the function updated the weight of the edge.
 ![image](https://user-images.githubusercontent.com/74323809/102720624-22542b80-42fe-11eb-92dd-9efcc4f77665.png)
 ![image](https://user-images.githubusercontent.com/74323809/102720657-59c2d800-42fe-11eb-9253-1d797cf83c84.png)

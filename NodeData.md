@@ -1,8 +1,10 @@
 Implements the interface of node_data.
 represents the node (vertex) and all its properties in adirected weighted undirected graph.
 
-![image](https://user-images.githubusercontent.com/74323809/102720095-d6ec4e00-42fa-11eb-9829-c2090e570812.png)
-![image](https://user-images.githubusercontent.com/74323809/102720179-77427280-42fb-11eb-85a3-a495aac6a155.png)
+![image](https://user-images.githubusercontent.com/74323809/102721102-4cf3b380-4301-11eb-97b3-c768e92d8c4c.png)
+this is how you can create a new NodeData
+![image](https://user-images.githubusercontent.com/74323809/102721143-ab209680-4301-11eb-89d6-56d7659f2153.png)
+
 
 
 

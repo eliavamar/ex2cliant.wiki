@@ -20,4 +20,6 @@ this method Initializing the game>> the arena, frame, pokeemons and agents.<br>
 ![image](https://user-images.githubusercontent.com/74323809/102724363-b7afe980-4317-11eb-8d73-50c4b941b6a4.png)<br>
 ![image](https://user-images.githubusercontent.com/74323809/102724366-be3e6100-4317-11eb-99d8-45dd2f01534d.png)<br>
 
+the results of this game:
+![image](https://user-images.githubusercontent.com/74323809/102724479-75d37300-4318-11eb-84b0-30e15ce8b594.png)
 
